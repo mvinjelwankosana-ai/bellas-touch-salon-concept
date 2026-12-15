@@ -35,7 +35,8 @@
   },
   "geo": {"@type": "GeoCoordinates", "latitude": -33.9399642, "longitude": 18.4692134},
   "openingHoursSpecification": [
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "17:00"}
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "17:30"}
   ],
   "sameAs": [
     "https://www.facebook.com/bellastouchsalon",
@@ -348,7 +349,7 @@ footer .logo{height:56px}
     </div>
     <ul class="facts">
       <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Bella%27s%20Touch%20Natural%20Hair%20Salon&amp;query_place_id=ChIJjdyRVRtdzB0RD0bZuhJN544"><span class="stars" aria-hidden="true">★★★★★</span> 4.6 on Google · 126 reviews</a></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon to Sat, 9 AM to 5 PM</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon to Fri 9 to 5, Sat 8:30 to 5:30</li>
       <li><a href="#visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:inline;vertical-align:-3px"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg> 44 Lower Main Road, Observatory</a></li>
     </ul>
   </div>
@@ -388,7 +389,7 @@ footer .logo{height:56px}
     <div class="svc-panel" id="panel-beauty" role="tabpanel" aria-labelledby="tab-beauty" hidden>
       <ul class="svc-list" data-group="beauty"></ul>
     </div>
-    <p class="svc-note">The yellow price and time boxes are placeholders. Bella's Touch would fill them in from its own price list, so clients know the cost and how long to set aside before they book.</p>
+    <p class="svc-note">Concept note: the yellow prices and times are estimates based on top natural hair salons in Cape Town and Sandton, not Bella's Touch's own prices. The salon would replace them with its own price list, so clients know the cost and how long to set aside before they book.</p>
   </div>
 </section>
 
@@ -522,7 +523,7 @@ footer .logo{height:56px}
             <tr data-day="3"><td>Wednesday</td><td>9 AM to 5 PM</td></tr>
             <tr data-day="4"><td>Thursday</td><td>9 AM to 5 PM</td></tr>
             <tr data-day="5"><td>Friday</td><td>9 AM to 5 PM</td></tr>
-            <tr data-day="6"><td>Saturday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td><td>8:30 AM to 5:30 PM</td></tr>
             <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
           </tbody>
         </table>
@@ -553,14 +554,14 @@ footer .logo{height:56px}
     <ol>
       <li><strong>Email works:</strong> every email link now goes to info@bellastouchsalon.co.za. On the current Contact page, the email link opens a message to a leftover template address.</li>
       <li><strong>Booking and WhatsApp on every phone screen:</strong> a bar at the bottom of the phone screen offers Book, WhatsApp and Call. The WhatsApp links use the wa.me format, which works on phones and computers.</li>
-      <li><strong>Services match the booking page:</strong> every service on the booking page is listed, each with its own Book button. Price and time boxes are ready for the salon's own price list.</li>
+      <li><strong>Services match the booking page:</strong> every service on the booking page is listed, each with its own Book button. Estimated prices and times show until the salon adds its own price list.</li>
       <li><strong>Reviews up front:</strong> the Google rating (4.6 from 126 reviews, checked 15 December 2026) shows at the top, with three client reviews from the current site.</li>
-      <li><strong>Address, hours and map on the home page:</strong> hours come from the salon's booking page.</li>
+      <li><strong>Address, hours and map on the home page:</strong> hours come from the salon's Google listing.</li>
       <li><strong>Gallery that leads to booking:</strong> each album card has a Book button for that style.</li>
       <li><strong>Found by people searching in Cape Town:</strong> the page title and description mention natural hair and Observatory, Cape Town, and the page carries business details search engines read.</li>
       <li><strong>Up to date:</strong> one copyright year, no empty links, no old blog posts on the home page.</li>
     </ol>
-    <p class="credits">Logo redrawn as a vector from Bella's Touch Salon's own logo, and colours taken from the logo and the salon's sage green walls. All photos are Bella's Touch's own, shown from its current website. Services, team, hours and contact details come from the salon's website and booking page. Nothing was invented: no prices, figures or reviews were added.</p>
+    <p class="credits">Logo redrawn as a vector from Bella's Touch Salon's own logo, and colours taken from the logo and the salon's sage green walls. All photos are Bella's Touch's own, shown from its current website. Services, team, hours and contact details come from the salon's website and booking page. No figures or reviews were invented. The prices and times shown are clearly marked estimates, based on top natural hair salons in Cape Town and Sandton, for the salon to replace.</p>
   </div>
 </aside>
 
@@ -593,45 +594,45 @@ footer .logo{height:56px}
 </nav>
 
 <script>
-/* Services, with booking links from the salon's booking page.
-   price and time stay empty until the salon gives its price list. */
+/* Services and booking links from the salon's booking page.
+   Prices and times are ESTIMATES from top Cape Town and Sandton salons (Dec 2026), to be replaced by the salon's own list. */
 var BOOK = "https://bellastouchhairsalon.setmore.com/book?";
 var SERVICES = {
   hair: [
-    ["Hair consultation", "step=additional-products&products=f309d5e3-d765-4f63-9933-1978e074cfe7&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Wash only", "step=staff&products=sf3791542542124052&type=service"],
-    ["Wash and trim", "step=staff&products=s38f81542621143292&type=service"],
-    ["Deep conditioning treatment", "step=staff&products=sf2c21542542223904&type=service"],
-    ["Cut", "step=staff&products=secac1542542185447&type=service"],
-    ["Silk press", "step=staff&products=s35771542621715698&type=service"],
-    ["Afro style", "step=staff&products=322efbb6-6301-41e1-bbce-8076ea73c76a&type=service"],
-    ["Braids and twists", "step=staff&products=s2be61542545496365&type=service"],
-    ["Cornrows", "step=staff&products=sb41a1543403512575&type=service"],
-    ["Half cornrows, half braids", "step=staff&products=s279e1543403460684&type=service"],
-    ["Faux locs and crochet locs", "step=staff&products=s6ec0143fe54708e0f9ed19571a38d6fe6776bf3f&type=service"],
-    ["Dreadlocks", "step=staff&products=s06831543403444665&type=service"],
-    ["Kiddies braids", "step=staff&products=sefd81543403560103&type=service"],
-    ["Kiddies cornrows", "step=staff&products=s3dca1543403608881&type=service"],
-    ["Weave", "step=staff&products=sbc361543403499167&type=service"],
-    ["Relaxer", "step=staff&products=s83481542542272284&type=service"],
-    ["Unplaiting (undo)", "step=staff&products=sa1ef1543403393726&type=service"]
+    ["Hair consultation", "R150", "20 min", "step=additional-products&products=f309d5e3-d765-4f63-9933-1978e074cfe7&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Wash only", "R300", "30 min", "step=staff&products=sf3791542542124052&type=service"],
+    ["Wash and trim", "R450", "1 hr", "step=staff&products=s38f81542621143292&type=service"],
+    ["Deep conditioning treatment", "R400", "45 min", "step=staff&products=sf2c21542542223904&type=service"],
+    ["Cut", "R300", "45 min", "step=staff&products=secac1542542185447&type=service"],
+    ["Silk press", "R950", "2 hr 30 min", "step=staff&products=s35771542621715698&type=service"],
+    ["Afro style", "R450", "1 hr", "step=staff&products=322efbb6-6301-41e1-bbce-8076ea73c76a&type=service"],
+    ["Braids and twists", "R1,050", "4 hr 30 min", "step=staff&products=s2be61542545496365&type=service"],
+    ["Cornrows", "R400", "1 hr 30 min", "step=staff&products=sb41a1543403512575&type=service"],
+    ["Half cornrows, half braids", "R850", "3 hr", "step=staff&products=s279e1543403460684&type=service"],
+    ["Faux locs and crochet locs", "R1,200", "4 hr", "step=staff&products=s6ec0143fe54708e0f9ed19571a38d6fe6776bf3f&type=service"],
+    ["Dreadlocks", "R650", "1 hr 30 min", "step=staff&products=s06831543403444665&type=service"],
+    ["Kiddies braids", "R550", "2 hr", "step=staff&products=sefd81543403560103&type=service"],
+    ["Kiddies cornrows", "R300", "1 hr", "step=staff&products=s3dca1543403608881&type=service"],
+    ["Weave", "R750", "2 hr 30 min", "step=staff&products=sbc361543403499167&type=service"],
+    ["Relaxer", "R650", "1 hr 30 min", "step=staff&products=s83481542542272284&type=service"],
+    ["Unplaiting (undo)", "R300", "1 hr", "step=staff&products=sa1ef1543403393726&type=service"]
   ],
   nails: [
-    ["Manicure", "step=additional-products&products=sc8251542545526200&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Pedicure", "step=additional-products&products=s3ad41542623143394&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Gelish", "step=staff&products=scb941543414317315&type=service"],
-    ["Gel or acrylic overlays", "step=additional-products&products=s64e51543414420957&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Acrylic tips", "step=additional-products&products=s69211543414091705&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Infills and repair", "step=additional-products&products=s69881543414351997&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Soak off", "step=staff&products=s71a41543414408561&type=service"]
+    ["Manicure", "R350", "45 min", "step=additional-products&products=sc8251542545526200&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Pedicure", "R450", "1 hr", "step=additional-products&products=s3ad41542623143394&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Gelish", "R250", "30 min", "step=staff&products=scb941543414317315&type=service"],
+    ["Gel or acrylic overlays", "R350", "1 hr", "step=additional-products&products=s64e51543414420957&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Acrylic tips", "R450", "1 hr 30 min", "step=additional-products&products=s69211543414091705&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Infills and repair", "R350", "1 hr 15 min", "step=additional-products&products=s69881543414351997&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Soak off", "R150", "30 min", "step=staff&products=s71a41543414408561&type=service"]
   ],
   beauty: [
-    ["Make-up", "step=additional-products&products=s82201542623291220&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Eyelash extensions", "step=additional-products&products=s2e314aa07afd45abf8037433556dffc9b9f67054&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Eyebrow tint and shape", "step=additional-products&products=s97187411182f81ef1e0d03144177f2f3deacc3e4&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Tint", "step=additional-products&products=s798a1542623320925&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
-    ["Waxing", "step=staff&products=s7e741543414528614&type=service"],
-    ["Massage", "step=additional-products&products=s8ce31543414504415&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"]
+    ["Make-up", "R450", "1 hr", "step=additional-products&products=s82201542623291220&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Eyelash extensions", "R450", "1 hr 30 min", "step=additional-products&products=s2e314aa07afd45abf8037433556dffc9b9f67054&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Eyebrow tint and shape", "R200", "30 min", "step=additional-products&products=s97187411182f81ef1e0d03144177f2f3deacc3e4&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Tint", "R150", "20 min", "step=additional-products&products=s798a1542623320925&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Waxing", "R180", "30 min", "step=staff&products=s7e741543414528614&type=service"],
+    ["Massage", "R500", "30 min", "step=additional-products&products=s8ce31543414504415&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"]
   ]
 };
 function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
@@ -639,9 +640,9 @@ document.querySelectorAll(".svc-list").forEach(function(ul){
   var html = "";
   SERVICES[ul.dataset.group].forEach(function(s){
     html += '<li class="svc"><div><div class="svc-name">' + esc(s[0]) + '</div>' +
-      '<div class="svc-meta"><span class="ph" title="Placeholder for the salon\'s price">Price: R —</span>' +
-      '<span class="ph" title="Placeholder for how long it takes">Time: —</span></div></div>' +
-      '<a class="book" href="' + esc(BOOK + s[1]) + '" aria-label="Book ' + esc(s[0]) + '">Book</a></li>';
+      '<div class="svc-meta"><span class="ph" title="Estimate, to be confirmed by the salon">Est. from ' + esc(s[1]) + '</span>' +
+      '<span class="ph" title="Estimate, to be confirmed by the salon">About ' + esc(s[2]) + '</span></div></div>' +
+      '<a class="book" href="' + esc(BOOK + s[3]) + '" aria-label="Book ' + esc(s[0]) + '">Book</a></li>';
   });
   ul.innerHTML = html;
 });

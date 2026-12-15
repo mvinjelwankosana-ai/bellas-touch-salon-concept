@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bella's Touch Hair Salon | Natural Hair Salon in Observatory, Cape Town (concept)</title>
+<meta name="description" content="Concept redesign: Bella's Touch is a natural hair salon in Observatory, Cape Town for braids, cornrows, locs, silk press, afro styles, kids' hair, nails and beauty. Gentle, pain-free care. Book online or WhatsApp us.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#34513a">
+<meta property="og:title" content="Bella's Touch Hair Salon | Natural hair salon in Observatory, Cape Town">
+<meta property="og:description" content="Gentle, pain-free natural hair care in Observatory, Cape Town. Book online or WhatsApp us.">
+<meta property="og:image" content="https://bellastouchsalon.co.za/images/2022/07/18/bella_home_slideshow_01.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 84'%3E%3Cpath fill='%238fae83' d='M29 7C21 9 17 16 18 24L13.5 31.5C13 32.5 14 33.4 15.2 33.6L17 34 16.4 37.2 18.6 38.2 17.6 40.4C17.4 41.5 18.3 42.3 18 43.4 17.6 45.8 19.5 48 23 48.6 25.5 49 26 51 25.3 54 24 60 20 67 14 74 22 79 30 80 34 78 41 60 44 42 42 26 40.5 14 36 8 29 7Z'/%3E%3Cpath fill='none' stroke='%2334513a' stroke-width='4' stroke-linecap='round' d='M33 5C45 13 35 30 38 42S49 63 31 79M40 4C52 13 42 30 45 42S56 63 38 80'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Parisienne&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Bella's Touch Hair Salon",
+  "description": "Natural hair salon in Observatory, Cape Town.",
+  "url": "https://bellastouchsalon.co.za/",
+  "telephone": "+27842567397",
+  "email": "info@bellastouchsalon.co.za",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "44 Lower Main Road",
+    "addressLocality": "Observatory, Cape Town",
+    "addressRegion": "Western Cape",
+    "postalCode": "7925",
+    "addressCountry": "ZA"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": -33.9399642, "longitude": 18.4692134},
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "17:00"}
+  ],
+  "sameAs": [
+    "https://www.facebook.com/bellastouchsalon",
+    "https://www.instagram.com/bellastouchhairsalon/",
+    "https://www.youtube.com/channel/UCdo2Vm4-VNgzbZkoeSX25Yg"
+  ]
+}
+</script>
+<style>
+:root{
+  --sage:#8fae83;       /* logo face */
+  --sage-soft:#e9f0e5;  /* tints */
+  --wall:#93bf8e;       /* salon wall green */
+  --forest:#34513a;     /* logo hair strands */
+  --forest-2:#27402c;
+  --ink:#1f2522;
+  --muted:#5b6660;
+  --cream:#faf8f3;
+  --line:#dfe6db;
+  --white:#fff;
+  --wa:#1f8f4e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,37,34,.10);
+  --head:"Abril Fatface", Georgia, "Times New Roman", serif;
+  --body:"Raleway", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --script:"Parisienne", "Brush Script MT", cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--forest)}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.15;margin:0 0 .4em;letter-spacing:.2px}
+h2{font-size:clamp(30px,6vw,44px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--forest);margin-bottom:10px}
+.lead{font-size:clamp(17px,2.4vw,19px);color:var(--muted);max-width:640px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;background:var(--forest);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--wall);outline-offset:2px;border-radius:6px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 24px;border-radius:999px;font-family:var(--body);font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--forest);color:#fff;box-shadow:0 6px 18px rgba(52,81,58,.28)}
+.btn-primary:hover{background:var(--forest-2)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-light{background:#fff;color:var(--forest);border-color:#fff}
+.btn-ghost{background:transparent;color:var(--forest);border-color:var(--forest)}
+.btn-ghost-light{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.85)}
+
+/* concept bar */
+.concept-bar{background:var(--sage-soft);color:var(--forest-2);font-size:14px;text-align:center;padding:8px 44px 8px 16px;position:relative;border-bottom:1px solid var(--line)}
+.concept-bar a{font-weight:700;color:var(--forest-2)}
+.concept-bar button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:22px;line-height:1;cursor:pointer;padding:6px 10px;color:var(--forest-2)}
+
+/* header */
+header.site{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink)}
+.logo{display:block;height:50px;width:auto}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:26px}
+nav.main a{text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;letter-spacing:1.6px;text-transform:uppercase}
+nav.main a:hover{color:var(--forest)}
+.hdr-actions{display:flex;align-items:center;gap:10px}
+.hdr-call{font-weight:700;text-decoration:none;color:var(--forest);font-size:15px;white-space:nowrap}
+.hdr .btn{min-height:44px;padding:10px 20px;font-size:15px}
+.menu-btn{display:none;background:none;border:2px solid var(--line);border-radius:12px;width:46px;height:46px;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-open .menu-btn span{background:transparent}
+.menu-open .menu-btn span::before{top:0;transform:rotate(45deg)}
+.menu-open .menu-btn span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;color:#fff;min-height:min(86vh,760px);display:flex;align-items:flex-end;background:#2c3a30}
+.hero picture,.hero .hero-img{position:absolute;inset:0;width:100%;height:100%}
+.hero .hero-img{object-fit:cover;object-position:35% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,35,28,.25) 0%,rgba(25,35,28,.45) 40%,rgba(20,30,23,.88) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:90px;padding-bottom:46px;width:100%}
+.hero .script{font-family:var(--script);font-size:clamp(30px,6vw,44px);color:#dbe9d4;line-height:1;margin-bottom:6px}
+.hero h1{font-size:clamp(40px,8.6vw,78px);max-width:860px;margin-bottom:14px;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero p.sub{font-size:clamp(17px,2.6vw,21px);max-width:620px;color:#eef3ec;margin-bottom:24px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.facts li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:600;backdrop-filter:blur(4px)}
+.facts a{color:#fff;text-decoration:none}
+.facts svg{width:17px;height:17px;flex:none}
+.stars{color:#f5c84c;letter-spacing:1px}
+
+/* sections */
+section{padding:72px 0}
+.sec-head{margin-bottom:30px}
+.alt{background:#fff}
+.green{background:var(--forest);color:#fff}
+.green .eyebrow{color:#cfe2c7}
+.green .lead{color:#dfeadb}
+
+/* promise strip */
+.promise{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.promise div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.promise strong{display:block;font-size:17px;margin-bottom:4px}
+.promise span{color:var(--muted);font-size:15px}
+.promise .ico{width:42px;height:42px;border-radius:12px;background:var(--sage-soft);display:flex;align-items:center;justify-content:center;margin-bottom:12px;color:var(--forest)}
+.promise .ico svg{width:22px;height:22px}
+
+/* services */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{font-family:var(--body);font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
+.tab[aria-selected="true"]{background:var(--forest);border-color:var(--forest);color:#fff}
+.svc-panel[hidden]{display:none}
+.svc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.svc{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 18px}
+.svc-name{font-weight:700;font-size:16.5px;line-height:1.3}
+.svc-meta{display:flex;gap:8px;margin-top:5px;flex-wrap:wrap}
+.ph{display:inline-block;font-size:12.5px;font-weight:600;color:#7a6a3a;background:#fbf3dc;border:1px dashed #d8c48a;border-radius:6px;padding:1px 8px}
+.svc a.book{flex:none;font-weight:700;font-size:14.5px;text-decoration:none;color:var(--forest);border:2px solid var(--forest);border-radius:999px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center}
+.svc a.book:hover{background:var(--forest);color:#fff}
+.svc-note{margin-top:18px;font-size:14.5px;color:var(--muted)}
+
+/* gallery */
+.albums{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.album{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;box-shadow:0 2px 0 rgba(0,0,0,.02)}
+.album .ph-wrap{aspect-ratio:4/3;overflow:hidden;background:var(--sage-soft)}
+.album img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.album:hover img{transform:scale(1.04)}
+.album .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.album h3{font-size:22px;margin:0}
+.album .count{color:var(--muted);font-size:14px}
+.album .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.album .links a{font-weight:700;font-size:14.5px;text-decoration:none}
+.album .links .bk{background:var(--forest);color:#fff;border-radius:999px;padding:9px 16px}
+.album .links .see{color:var(--forest);padding:9px 4px}
+
+/* about / team */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:auto}
+.mission{font-family:var(--head);font-size:clamp(24px,4vw,32px);color:var(--forest);margin:18px 0 10px}
+.team{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+.team a{display:inline-block;text-decoration:none;background:var(--sage-soft);color:var(--forest-2);font-weight:600;font-size:14.5px;border-radius:999px;padding:7px 14px}
+.team a:hover{background:var(--forest);color:#fff}
+.team small{font-weight:500;opacity:.8}
+
+/* reviews */
+.rating{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:22px 24px;margin-bottom:26px}
+.rating .big{font-family:var(--head);font-size:56px;line-height:1}
+.rating .stars{font-size:24px}
+.rating .src{font-size:14px;color:#d6e4d0}
+.rating .btn{margin-left:auto}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.quote p{font-size:16px}
+.quote .who{margin-top:auto;font-weight:700;color:var(--forest)}
+.quote .from{font-size:13px;color:var(--muted);font-weight:500}
+.reviews-note{font-size:13.5px;color:#cfe0c8;margin-top:16px}
+
+/* offer */
+.offer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--sage-soft);border-radius:var(--radius);padding:26px 28px;border:1px solid var(--line)}
+.offer h3{margin:0 0 4px}
+.offer p{margin:0;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;align-items:stretch}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card h3{margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;margin:4px 0 6px;font-size:16px}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--forest);font-weight:700}
+.contact-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.contact-list li{display:flex;gap:12px;align-items:flex-start}
+.contact-list svg{width:20px;height:20px;flex:none;margin-top:4px;color:var(--forest)}
+.contact-list a{font-weight:600}
+.map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--sage-soft);position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.visit-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* concept notes */
+.notes{background:#f1efe8;border-top:1px solid var(--line);padding:56px 0}
+.notes ol{padding-left:22px;margin:0 0 18px}
+.notes li{margin-bottom:8px}
+.notes .credits{font-size:14px;color:var(--muted)}
+
+/* footer */
+footer.site{background:var(--forest-2);color:#dfe9db;padding:44px 0 110px;font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo{height:56px}
+.social{display:flex;gap:10px;list-style:none;margin:0;padding:0}
+.social a{display:flex;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;background:rgba(255,255,255,.1);color:#fff}
+.social a:hover{background:var(--sage)}
+.social svg{width:20px;height:20px}
+.foot-small{margin-top:22px;font-size:13.5px;color:#b9c9b4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-small a{color:#dfe9db}
+
+/* mobile action bar */
+.actionbar{display:none}
+
+@media (max-width:980px){
+  .promise{grid-template-columns:repeat(2,1fr)}
+  .albums{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .quotes .quote:nth-child(3){display:none}
+  .split{grid-template-columns:1fr;gap:26px}
+  .visit{grid-template-columns:1fr}
+  .hdr-call{display:none}
+}
+@media (max-width:820px){
+  nav.main{position:fixed;inset:68px 0 auto 0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);transform:translateY(-120%);transition:transform .25s ease;z-index:39;visibility:hidden}
+  .menu-open nav.main{transform:none;visibility:visible}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 20px 18px}
+  nav.main a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .menu-btn{display:flex}
+  .hdr .btn{display:none}
+  .svc-list{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  section{padding:56px 0}
+  .logo{height:44px}
+  .hero{min-height:auto}
+  .hero .wrap{padding-top:120px;padding-bottom:34px}
+  .hero-cta .btn{flex:1 1 100%}
+  .facts li{font-size:13.5px;padding:7px 12px}
+  .promise{grid-template-columns:1fr 1fr;gap:12px}
+  .promise div{padding:16px}
+  .albums{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .quotes .quote:nth-child(3){display:flex}
+  .rating .btn{margin-left:0;width:100%}
+  .offer .btn{width:100%}
+  .map{min-height:300px}
+  .concept-bar{font-size:12.5px}
+  .actionbar{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(0,0,0,.08)}
+  .actionbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;border-radius:14px;text-decoration:none;font-weight:700;font-size:13.5px}
+  .actionbar svg{width:21px;height:21px}
+  .actionbar .ab-book{background:var(--forest);color:#fff}
+  .actionbar .ab-wa{background:#e8f6ee;color:var(--wa)}
+  .actionbar .ab-call{background:var(--sage-soft);color:var(--forest-2)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="concept-bar" id="conceptBar" role="note">
+  Concept redesign by Studio44 Cape Town, not Bella's Touch Salon's official website. <a href="#concept-notes">See what changed</a>
+  <button type="button" aria-label="Hide this note" onclick="document.getElementById('conceptBar').remove()">&times;</button>
+</div>
+
+<!-- Logo: redrawn as SVG from Bella's Touch Salon's own logo (profile, three hair curves, script wordmark). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="bt-mark" viewBox="0 0 64 84">
+      <path fill="#8fae83" d="M29 7C21 9 17 16 18 24L13.5 31.5C13 32.5 14 33.4 15.2 33.6L17 34 16.4 37.2 18.6 38.2 17.6 40.4C17.4 41.5 18.3 42.3 18 43.4 17.6 45.8 19.5 48 23 48.6 25.5 49 26 51 25.3 54 24 60 20 67 14 74 22 79 30 80 34 78 41 60 44 42 42 26 40.5 14 36 8 29 7Z"/>
+      <path fill="none" stroke="#34513a" stroke-width="3.2" stroke-linecap="round" d="M33 5C45 13 35 30 38 42S49 63 31 79"/>
+      <path fill="none" stroke="#34513a" stroke-width="3.2" stroke-linecap="round" d="M39 4C51 13 41 30 44 42S55 63 37 80"/>
+      <path fill="none" stroke="#6f8f66" stroke-width="2.6" stroke-linecap="round" d="M45 6C55 15 47 30 50 42S59 61 45 76"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site" id="top">
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Bella's Touch Hair Salon, back to top">
+      <svg class="logo" viewBox="0 0 250 84" role="img" aria-label="Bella's Touch Hair Salon logo">
+        <use href="#bt-mark" x="0" y="0" width="64" height="84"/>
+        <text x="66" y="48" font-family="Parisienne, 'Brush Script MT', cursive" font-size="40" fill="#8fae83" stroke="#4a5a4c" stroke-width=".6" paint-order="stroke">Bella's Touch</text>
+        <text x="104" y="72" font-family="Raleway, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3" fill="#2f3532">HAIR SALON</text>
+      </svg>
+    </a>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="hdr-actions">
+      <a class="hdr-call" href="tel:+27842567397">084 256 7397</a>
+      <a class="btn btn-primary" href="https://bellastouchhairsalon.setmore.com/book">Book now</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav" id="menuBtn"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle" style="padding:0">
+  <img class="hero-img" src="https://bellastouchsalon.co.za/images/2022/07/18/bella_home_slideshow_01.jpg" alt="Inside Bella's Touch Hair Salon in Observatory: sage green walls, mirrors and styling chairs" fetchpriority="high">
+  <div class="wrap">
+    <div class="script">Bella's Touch</div>
+    <h1 id="heroTitle">Natural hair lovers at heart</h1>
+    <p class="sub">A natural hair salon in Observatory, Cape Town. Braids, cornrows, locs, silk press and afro styles, done gently and pain-free, with no heat on natural hair.</p>
+    <div class="hero-cta">
+      <a class="btn btn-light" href="https://bellastouchhairsalon.setmore.com/book">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+        Book an appointment</a>
+      <a class="btn btn-wa wa-link" href="https://wa.me/27842567397?text=Hi%20Bella%27s%20Touch%2C%20I%27d%20like%20to%20book%20an%20appointment.">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        WhatsApp us</a>
+    </div>
+    <ul class="facts">
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Bella%27s%20Touch%20Natural%20Hair%20Salon&amp;query_place_id=ChIJjdyRVRtdzB0RD0bZuhJN544"><span class="stars" aria-hidden="true">★★★★★</span> 4.6 on Google · 126 reviews</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon to Sat, 9 AM to 5 PM</li>
+      <li><a href="#visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:inline;vertical-align:-3px"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg> 44 Lower Main Road, Observatory</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section aria-label="Why clients choose Bella's Touch" style="padding:40px 0 0">
+  <div class="wrap promise">
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"/></svg></span><strong>Gentle and pain-free</strong><span>No pulling on your edges, kind to sensitive scalps.</span></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11Z"/><path d="M4 4l16 16"/></svg></span><strong>No heat on natural hair</strong><span>Care that keeps your curls healthy.</span></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20a6 6 0 0 1 12 0M14 20a4 4 0 0 1 7 0"/></svg></span><strong>Kids welcome</strong><span>Kiddies braids and cornrows, with patience.</span></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span><strong>We listen, we advise</strong><span>A consultation first, and you choose the style.</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" aria-labelledby="svcTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2 id="svcTitle">Hair, nails and beauty</h2>
+      <p class="lead">Pick a service to book it online. You can add more than one service in the same booking.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Service groups">
+      <button class="tab" role="tab" id="tab-hair" aria-controls="panel-hair" aria-selected="true">Hair</button>
+      <button class="tab" role="tab" id="tab-nails" aria-controls="panel-nails" aria-selected="false" tabindex="-1">Nails</button>
+      <button class="tab" role="tab" id="tab-beauty" aria-controls="panel-beauty" aria-selected="false" tabindex="-1">Beauty</button>
+    </div>
+
+    <div class="svc-panel" id="panel-hair" role="tabpanel" aria-labelledby="tab-hair">
+      <ul class="svc-list" data-group="hair"></ul>
+    </div>
+    <div class="svc-panel" id="panel-nails" role="tabpanel" aria-labelledby="tab-nails" hidden>
+      <ul class="svc-list" data-group="nails"></ul>
+    </div>
+    <div class="svc-panel" id="panel-beauty" role="tabpanel" aria-labelledby="tab-beauty" hidden>
+      <ul class="svc-list" data-group="beauty"></ul>
+    </div>
+    <p class="svc-note">The yellow price and time boxes are placeholders. Bella's Touch would fill them in from its own price list, so clients know the cost and how long to set aside before they book.</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="alt" aria-labelledby="galTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Gallery</span>
+      <h2 id="galTitle">Find your next look</h2>
+      <p class="lead">Real clients, real styles from our salon. See a look you love? Book it straight from the album.</p>
+    </div>
+    <div class="albums">
+      <article class="album">
+        <div class="ph-wrap"><img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/speasyimagegallery/albums/6/images/conrows-34.jpg" alt="Two feed-in cornrow braids, side view"></div>
+        <div class="body"><h3>Cornrows</h3><span class="count">93 photos</span>
+          <div class="links"><a class="bk" href="https://bellastouchhairsalon.setmore.com/book?step=staff&amp;products=sb41a1543403512575&amp;type=service">Book cornrows</a><a class="see" href="https://bellastouchsalon.co.za/index.php/gallery/cornrows">See the album</a></div></div>
+      </article>
+      <article class="album">
+        <div class="ph-wrap"><img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/speasyimagegallery/albums/10/images/fd40d1ac-34f0-4cfa-9e36-352def07d6a4.jpeg" alt="Long twists with gold hair cuffs"></div>
+        <div class="body"><h3>Braids and twists</h3><span class="count">37 photos</span>
+          <div class="links"><a class="bk" href="https://bellastouchhairsalon.setmore.com/book?step=staff&amp;products=s2be61542545496365&amp;type=service">Book braids</a><a class="see" href="https://bellastouchsalon.co.za/index.php/gallery/long-braids">See the album</a></div></div>
+      </article>
+      <article class="album">
+        <div class="ph-wrap"><img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/speasyimagegallery/albums/13/images/608d04f2-6514-4e2f-8542-39f83201cb2d.jpeg" alt="A child's hair in two puffs with a twisted pattern at the back"></div>
+        <div class="body"><h3>Kids</h3><span class="count">88 photos</span>
+          <div class="links"><a class="bk" href="https://bellastouchhairsalon.setmore.com/book?step=staff&amp;products=sefd81543403560103&amp;type=service">Book kiddies braids</a><a class="see" href="https://bellastouchsalon.co.za/index.php/gallery/kids">See the album</a></div></div>
+      </article>
+      <article class="album">
+        <div class="ph-wrap"><img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/speasyimagegallery/albums/9/images/afro-79.jpg" alt="A stylist shaping a client's afro into an updo"></div>
+        <div class="body"><h3>Afro styles</h3><span class="count">45 photos</span>
+          <div class="links"><a class="bk" href="https://bellastouchhairsalon.setmore.com/book?step=staff&amp;products=322efbb6-6301-41e1-bbce-8076ea73c76a&amp;type=service">Book an afro style</a><a class="see" href="https://bellastouchsalon.co.za/index.php/gallery/afro-styles">See the album</a></div></div>
+      </article>
+      <article class="album">
+        <div class="ph-wrap"><img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/speasyimagegallery/albums/17/images/dreadlocks-34.jpg" alt="Long dreadlocks being styled in front of a salon mirror"></div>
+        <div class="body"><h3>Dreadlocks</h3><span class="count">20 photos</span>
+          <div class="links"><a class="bk" href="https://bellastouchhairsalon.setmore.com/book?step=staff&amp;products=s06831543403444665&amp;type=service">Book dreadlocks</a><a class="see" href="https://bellastouchsalon.co.za/index.php/gallery/dreadlocks">See the album</a></div></div>
+      </article>
+      <article class="album">
+        <div class="ph-wrap"><img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/speasyimagegallery/albums/5/images/bridal-photos22.jpg" alt="A smooth bridal low bun with pearl pins"></div>
+        <div class="body"><h3>Bridal</h3><span class="count">26 photos</span>
+          <div class="links"><a class="bk" href="https://wa.me/27842567397?text=Hi%20Bella%27s%20Touch%2C%20I%27d%20like%20to%20ask%20about%20bridal%20hair." >Ask about bridal</a><a class="see" href="https://bellastouchsalon.co.za/index.php/gallery/bridal-photos">See the album</a></div></div>
+      </article>
+    </div>
+    <p class="svc-note">More albums on our current site: Bobs, Benny and Betty, Passion Twist, Cut, Men, Make-up, Nails and Behind the scenes.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap split">
+    <img loading="lazy" decoding="async" src="https://bellastouchsalon.co.za/images/2022/07/21/team_photo.jpg" alt="The Bella's Touch team in the salon, wearing black salon uniforms" width="1280" height="607">
+    <div>
+      <span class="eyebrow">About us</span>
+      <h2 id="aboutTitle">Natural hair care in Observatory since 2016</h2>
+      <p>Bella's Touch brings over a decade of experience with natural, afro-textured hair to the heart of Observatory. Our vision is to transform the hair industry by sharing our knowledge with every man and woman on the African continent and beyond.</p>
+      <p class="mission">"We listen, we advise, you choose."</p>
+      <p>Book with your favourite stylist:</p>
+      <ul class="team">
+        <li><a href="https://bellastouchhairsalon.setmore.com/team/rd12a3b6f14a616492935bdd0a90db3456d3f2e0c">Belinda Masamba</a></li>
+        <li><a href="https://bellastouchhairsalon.setmore.com/team/r52391542118664593">Rachelle Makira</a></li>
+        <li><a href="https://bellastouchhairsalon.setmore.com/team/r9ba31620827000406">Beatrice Sakala</a></li>
+        <li><a href="https://bellastouchhairsalon.setmore.com/team/r374c1620827093493">Raisa Mondonga</a></li>
+        <li><a href="https://bellastouchhairsalon.setmore.com/team/r0d271641810744327">Tancia Ngongo</a></li>
+        <li><a href="https://bellastouchhairsalon.setmore.com/team/rf7601543402775422">Any stylist</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="green" aria-labelledby="revTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Reviews</span>
+      <h2 id="revTitle">Loved by natural hair clients</h2>
+    </div>
+    <div class="rating">
+      <div class="big">4.6</div>
+      <div>
+        <div class="stars" aria-label="4.6 out of 5 stars">★★★★<span style="opacity:.55">★</span></div>
+        <div><strong>126 Google reviews</strong></div>
+        <div class="src">Google rating as checked on 15 December 2026</div>
+      </div>
+      <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=Bella%27s%20Touch%20Natural%20Hair%20Salon&amp;query_place_id=ChIJjdyRVRtdzB0RD0bZuhJN544">Read our Google reviews</a>
+    </div>
+    <div class="quotes">
+      <figure class="quote" style="margin:0">
+        <p>"Amazing! These ladies treated my hair like it was precious."</p>
+        <figcaption class="who">Stefanie Morris</figcaption>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <p>"The best handling of my afro textured hair that I have ever had!"</p>
+        <figcaption class="who">Ayanda Mdludlu</figcaption>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <p>"Belinda is amazing! My 5 year old daughter has an incredibly sensitive scalp, Belinda did her dreads&hellip;"</p>
+        <figcaption class="who">Selena Kempster-Davies</figcaption>
+      </figure>
+    </div>
+    <p class="reviews-note">Excerpts from client reviews published on Bella's Touch's current website.</p>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section aria-label="Refer a friend" style="padding:56px 0 0">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <h3>Refer a friend, get 10% off</h3>
+        <p>Plus earn reward points each time you come in for any of our services.</p>
+      </div>
+      <a class="btn btn-primary" href="https://bellastouchhairsalon.setmore.com/book">Book your next visit</a>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" aria-labelledby="visitTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Visit us</span>
+      <h2 id="visitTitle">Find the salon</h2>
+    </div>
+    <div class="visit">
+      <div class="card">
+        <h3>Opening hours</h3>
+        <table class="hours" aria-label="Opening hours">
+          <tbody>
+            <tr data-day="1"><td>Monday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="2"><td>Tuesday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="4"><td>Thursday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="5"><td>Friday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td><td>9 AM to 5 PM</td></tr>
+            <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>44 Lower Main Road, Observatory, Cape Town, 7925</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span><a href="tel:+27842567397">084 256 7397</a> (mobile and WhatsApp)<br><a href="tel:+27214471368">021 447 1368</a> (salon)</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@bellastouchsalon.co.za?subject=Enquiry%20from%20your%20website">info@bellastouchsalon.co.za</a></li>
+        </ul>
+        <div class="visit-cta">
+          <a class="btn btn-primary" href="https://bellastouchhairsalon.setmore.com/book">Book now</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=44%20Lower%20Main%20Road%2C%20Observatory%2C%20Cape%20Town%2C%207925">Get directions</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Bella's Touch Hair Salon at 44 Lower Main Road, Observatory" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=44%20Lower%20Main%20Road%2C%20Observatory%2C%20Cape%20Town&amp;z=16&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- CONCEPT NOTES -->
+<aside class="notes" id="concept-notes" aria-labelledby="notesTitle">
+  <div class="wrap">
+    <span class="eyebrow">Concept notes</span>
+    <h2 id="notesTitle" style="font-size:clamp(26px,5vw,36px)">What this concept fixes</h2>
+    <ol>
+      <li><strong>Email works:</strong> every email link now goes to info@bellastouchsalon.co.za. On the current Contact page, the email link opens a message to a leftover template address.</li>
+      <li><strong>Booking and WhatsApp on every phone screen:</strong> a bar at the bottom of the phone screen offers Book, WhatsApp and Call. The WhatsApp links use the wa.me format, which works on phones and computers.</li>
+      <li><strong>Services match the booking page:</strong> every service on the booking page is listed, each with its own Book button. Price and time boxes are ready for the salon's own price list.</li>
+      <li><strong>Reviews up front:</strong> the Google rating (4.6 from 126 reviews, checked 15 December 2026) shows at the top, with three client reviews from the current site.</li>
+      <li><strong>Address, hours and map on the home page:</strong> hours come from the salon's booking page.</li>
+      <li><strong>Gallery that leads to booking:</strong> each album card has a Book button for that style.</li>
+      <li><strong>Found by people searching in Cape Town:</strong> the page title and description mention natural hair and Observatory, Cape Town, and the page carries business details search engines read.</li>
+      <li><strong>Up to date:</strong> one copyright year, no empty links, no old blog posts on the home page.</li>
+    </ol>
+    <p class="credits">Logo redrawn as a vector from Bella's Touch Salon's own logo, and colours taken from the logo and the salon's sage green walls. All photos are Bella's Touch's own, shown from its current website. Services, team, hours and contact details come from the salon's website and booking page. Nothing was invented: no prices, figures or reviews were added.</p>
+  </div>
+</aside>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <svg class="logo" viewBox="0 0 250 84" role="img" aria-label="Bella's Touch Hair Salon logo">
+        <use href="#bt-mark" x="0" y="0" width="64" height="84"/>
+        <text x="66" y="48" font-family="Parisienne, 'Brush Script MT', cursive" font-size="40" fill="#cfe2c7">Bella's Touch</text>
+        <text x="104" y="72" font-family="Raleway, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3" fill="#ffffff">HAIR SALON</text>
+      </svg>
+      <ul class="social">
+        <li><a href="https://www.instagram.com/bellastouchhairsalon/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="https://www.facebook.com/bellastouchsalon" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.1A21 21 0 0 0 14.6 2C12.2 2 10.6 3.4 10.6 6.1V8H8v3.4h2.6V22H14V11.4h2.7L17 8Z"/></svg></a></li>
+        <li><a href="https://www.youtube.com/channel/UCdo2Vm4-VNgzbZkoeSX25Yg" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></svg></a></li>
+        <li><a class="wa-link" href="https://wa.me/27842567397?text=Hi%20Bella%27s%20Touch" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="foot-small">
+      <span>&copy; <span id="yr">2026</span> Bella's Touch Hair Salon, 44 Lower Main Road, Observatory, Cape Town</span>
+      <span>Concept design by Studio44 Cape Town</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="ab-book" href="https://bellastouchhairsalon.setmore.com/book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Book now</a>
+  <a class="ab-wa wa-link" href="https://wa.me/27842567397?text=Hi%20Bella%27s%20Touch%2C%20I%27d%20like%20to%20book%20an%20appointment."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a>
+  <a class="ab-call" href="tel:+27842567397"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Call</a>
+</nav>
+
+<script>
+/* Services, with booking links from the salon's booking page.
+   price and time stay empty until the salon gives its price list. */
+var BOOK = "https://bellastouchhairsalon.setmore.com/book?";
+var SERVICES = {
+  hair: [
+    ["Hair consultation", "step=additional-products&products=f309d5e3-d765-4f63-9933-1978e074cfe7&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Wash only", "step=staff&products=sf3791542542124052&type=service"],
+    ["Wash and trim", "step=staff&products=s38f81542621143292&type=service"],
+    ["Deep conditioning treatment", "step=staff&products=sf2c21542542223904&type=service"],
+    ["Cut", "step=staff&products=secac1542542185447&type=service"],
+    ["Silk press", "step=staff&products=s35771542621715698&type=service"],
+    ["Afro style", "step=staff&products=322efbb6-6301-41e1-bbce-8076ea73c76a&type=service"],
+    ["Braids and twists", "step=staff&products=s2be61542545496365&type=service"],
+    ["Cornrows", "step=staff&products=sb41a1543403512575&type=service"],
+    ["Half cornrows, half braids", "step=staff&products=s279e1543403460684&type=service"],
+    ["Faux locs and crochet locs", "step=staff&products=s6ec0143fe54708e0f9ed19571a38d6fe6776bf3f&type=service"],
+    ["Dreadlocks", "step=staff&products=s06831543403444665&type=service"],
+    ["Kiddies braids", "step=staff&products=sefd81543403560103&type=service"],
+    ["Kiddies cornrows", "step=staff&products=s3dca1543403608881&type=service"],
+    ["Weave", "step=staff&products=sbc361543403499167&type=service"],
+    ["Relaxer", "step=staff&products=s83481542542272284&type=service"],
+    ["Unplaiting (undo)", "step=staff&products=sa1ef1543403393726&type=service"]
+  ],
+  nails: [
+    ["Manicure", "step=additional-products&products=sc8251542545526200&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Pedicure", "step=additional-products&products=s3ad41542623143394&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Gelish", "step=staff&products=scb941543414317315&type=service"],
+    ["Gel or acrylic overlays", "step=additional-products&products=s64e51543414420957&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Acrylic tips", "step=additional-products&products=s69211543414091705&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Infills and repair", "step=additional-products&products=s69881543414351997&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Soak off", "step=staff&products=s71a41543414408561&type=service"]
+  ],
+  beauty: [
+    ["Make-up", "step=additional-products&products=s82201542623291220&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Eyelash extensions", "step=additional-products&products=s2e314aa07afd45abf8037433556dffc9b9f67054&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Eyebrow tint and shape", "step=additional-products&products=s97187411182f81ef1e0d03144177f2f3deacc3e4&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Tint", "step=additional-products&products=s798a1542623320925&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"],
+    ["Waxing", "step=staff&products=s7e741543414528614&type=service"],
+    ["Massage", "step=additional-products&products=s8ce31543414504415&type=service&staff=rd12a3b6f14a616492935bdd0a90db3456d3f2e0c&staffSelected=false"]
+  ]
+};
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+document.querySelectorAll(".svc-list").forEach(function(ul){
+  var html = "";
+  SERVICES[ul.dataset.group].forEach(function(s){
+    html += '<li class="svc"><div><div class="svc-name">' + esc(s[0]) + '</div>' +
+      '<div class="svc-meta"><span class="ph" title="Placeholder for the salon\'s price">Price: R —</span>' +
+      '<span class="ph" title="Placeholder for how long it takes">Time: —</span></div></div>' +
+      '<a class="book" href="' + esc(BOOK + s[1]) + '" aria-label="Book ' + esc(s[0]) + '">Book</a></li>';
+  });
+  ul.innerHTML = html;
+});
+
+/* tabs */
+var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+function selectTab(t){
+  tabs.forEach(function(x){
+    var on = x === t;
+    x.setAttribute("aria-selected", on);
+    x.tabIndex = on ? 0 : -1;
+    document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+  });
+}
+tabs.forEach(function(t, i){
+  t.addEventListener("click", function(){ selectTab(t); });
+  t.addEventListener("keydown", function(e){
+    var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if(n){ var nt = tabs[(i + n + tabs.length) % tabs.length]; selectTab(nt); nt.focus(); }
+  });
+});
+
+/* phone menu */
+var btn = document.getElementById("menuBtn");
+btn.addEventListener("click", function(){
+  var open = document.body.classList.toggle("menu-open");
+  btn.setAttribute("aria-expanded", open);
+  btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+});
+document.querySelectorAll("#mainNav a").forEach(function(a){
+  a.addEventListener("click", function(){
+    document.body.classList.remove("menu-open");
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", "Open menu");
+  });
+});
+
+/* highlight today in the hours table (South African time) */
+try{
+  var day = new Date(new Date().toLocaleString("en-US",{timeZone:"Africa/Johannesburg"})).getDay();
+  var row = document.querySelector('.hours tr[data-day="' + day + '"]');
+  if(row){ row.className = "today"; row.cells[0].textContent += " (today)"; }
+}catch(e){}
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
